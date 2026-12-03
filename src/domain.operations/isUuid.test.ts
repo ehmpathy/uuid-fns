@@ -1,6 +1,7 @@
 import { given, then } from 'test-fns';
 
-import type { Uuid } from '../domain.objects/Uuid';
+import type { Uuid } from '@/src/domain.objects/Uuid';
+
 import { isUuid } from './isUuid';
 
 describe('isUuid', () => {

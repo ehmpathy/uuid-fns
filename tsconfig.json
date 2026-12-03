@@ -1,7 +1,6 @@
 {
   "compilerOptions": {
     "declaration": true,
-    "importsNotUsedAsValues": "remove",
     "noPropertyAccessFromIndexSignature": false,
     "noUnusedLocals": false,
     "noUnusedParameters": false,
@@ -11,16 +10,29 @@
     "sourceMap": true,
     "outDir": "dist",
     "target": "es2020",
-    "incremental": true
+    "incremental": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "types": [
+      "node",
+      "jest"
+    ],
+    "module": "node16",
+    "moduleResolution": "node16"
   },
   "extends": [
     "@tsconfig/strictest/tsconfig.json",
     "@tsconfig/node20/tsconfig.json"
   ],
   "include": [
-    "**/*.ts"
+    "**/*.ts",
+    "src/.test/**/*.ts"
   ],
   "exclude": [
+    ".agent/.cache",
     "dist",
     "coverage",
     "node_modules"

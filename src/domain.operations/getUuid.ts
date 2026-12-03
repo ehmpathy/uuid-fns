@@ -1,6 +1,7 @@
 import { v4 as uuid } from 'uuid';
 
-import type { Uuid } from '../domain.objects/Uuid';
+import type { Uuid } from '@/src/domain.objects/Uuid';
+
 import { isUuid } from './isUuid';
 
 /**
