@@ -14,3 +14,20 @@ ignores:
   - "@swc/core"
   - "@swc/jest"
   - tsx
+  - "@/*"
+  - "@/.*"
+  - rhachet*
+  - declastruct-aws
+  - declastruct-unix-network
+  - tsc-alias
+  - yalc
+  - test-fns
+  - type-fns
+  - yaml
+ignorePatterns:
+  - .agent/.actors
+  - .agent/.cache
+  - .temp
+  - .claude
+  - .agent/repo=*
+  - "!.agent/repo=.this"
