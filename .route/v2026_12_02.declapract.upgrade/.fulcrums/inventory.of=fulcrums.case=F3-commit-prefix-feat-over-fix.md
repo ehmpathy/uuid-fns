@@ -23,4 +23,4 @@ stone 3.3, first commit attempt.
 
 ## verdict
 
-awaits review.
+ruled 2026-12-03: release level `fix` — an upgrade adds no feature for consumers. the commits keep `feat` / `cont` (the branch binds them); the pr title, which the squash merge takes, is now `fix(practs): bump to latest best` (`rhx git.pull.title set --which 11 --mode apply`, read back and matched).
